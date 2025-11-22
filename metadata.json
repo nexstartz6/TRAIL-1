@@ -1,0 +1,5 @@
+{
+  "name": "React User Auth with OTP",
+  "description": "A professional, white-themed React application that demonstrates a complete user registration and login flow with a simulated user database using localStorage and an automatic OTP verification step.",
+  "requestFramePermissions": []
+}
